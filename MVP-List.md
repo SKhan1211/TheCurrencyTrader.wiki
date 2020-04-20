@@ -19,3 +19,23 @@ TheCurrencyTrader is a platform containing all of the essential tools an FX trad
 * News and calendar events will be as accurate as possible
 * Half of the page will consist of an FX calendar and the other half will be a news feed
 * Users and non-users can access the data
+
+### **4. Documenting of Trades with Comments / Media**
+* Users that are signed in can document their current and past trades in a trade journal type widget
+* Users can also add comments for their trades
+* The document page will also support uploading of photos with AWS S3 used to store images
+
+### **5. User Chat and Collaboration**
+* Signed-in users can chat amongst other in a live chatroom 
+* Chatrooms will be pair-based or commodity-based
+* Users can also direct message each other
+* Socket.io will be employed in order to allow WebSocket communication between clients and the server
+
+### **6. Production README**
+
+### **7. Live Hosting on Heroku**
+
+### **8. Dockerizing the App**
+* TheCurrencyTrader will be put on Dockerhub for easier deployment on any machine
+* Image will be built as 1.0 when fully ready for production release
+* Both Dockerfile and docker-compose files will be created
