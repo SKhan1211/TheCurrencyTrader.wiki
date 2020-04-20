@@ -1,0 +1,1 @@
+Welcome to the TheCurrencyTrader wiki! Here you will find an outline of design documents.
