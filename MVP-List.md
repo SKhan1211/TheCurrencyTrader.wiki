@@ -32,8 +32,13 @@ TheCurrencyTrader is a platform containing all of the essential tools an FX trad
 * Socket.io will be employed in order to allow WebSocket communication between clients and the server
 
 ### **6. Production README**
+* Production README will be clear, concise, and documentating every integral step of the platform
+* It will include a Table of Contents to allow for easier referencing
+* It will also have images of the web app and pictures of code that solved important challenges
 
 ### **7. Live Hosting on Heroku**
+* Web app will be initially hosted on a free-tier of Heroku
+* Eventually, decisions will be made on how to proceed for cloud hosting
 
 ### **8. Dockerizing the App**
 * TheCurrencyTrader will be put on Dockerhub for easier deployment on any machine
