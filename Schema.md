@@ -57,7 +57,7 @@
 |`updated_at`|datetime|not null|
 * index on `note_id`
 
-## `chats`
+## `chat`
 |column name|data type|details|
 |-|-|-|
 
