@@ -15,4 +15,6 @@
 * `getUserByEmail(email) - get user with input email
 
 ### Mutations
+
+### `users`
 * `saveUser({ email, username, password, first_name, last_name, is_verified })` - save a new user
