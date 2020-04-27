@@ -56,3 +56,11 @@
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * index on `note_id`
+
+## `chats`
+|column name|data type|details|
+|-|-|-|
+
+## `livestream chat`
+|column name|data type|details|
+|-|-|-|
